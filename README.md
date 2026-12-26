@@ -1,4 +1,4 @@
-# Uma R Smith
+# Uma Rethina Smith
 
 Senior Engineering Manager · AI Platform & Agentic Systems
 
