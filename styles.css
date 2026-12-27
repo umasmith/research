@@ -258,6 +258,10 @@ a:hover {
   grid-column: 1 / -1;
 }
 
+.research-grid > .research-card {
+  grid-column: 1 / -1;
+}
+
 .paper-abstract {
   max-width: 82ch;
 }
