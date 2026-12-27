@@ -254,6 +254,14 @@ a:hover {
   margin: 0 0 8px;
 }
 
+.paper-card {
+  grid-column: 1 / -1;
+}
+
+.paper-abstract {
+  max-width: 82ch;
+}
+
 .patent-number {
   margin: 12px 0;
   color: var(--accent);
