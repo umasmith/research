@@ -2,11 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content=
-    "Uma Rethina Smith: engineering leadership, applied AI research and technical innovation">
-    <title>Uma Rethina Smith | Research &amp; Engineering</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resume of Uma Rethina Smith, engineering leader in AI platforms and distributed systems.">
+    <title>Resume | Uma Rethina Smith</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
   </head>
   <body>
     <main class="wrap">
@@ -18,37 +18,15 @@
           ENGINEERING LEADER | AI &amp; AGENTIC SYSTEMS | DISTRIBUTED SYSTEMS | APPLIED RESEARCH
         </p>
         <div class="contact">
-          Sunnyvale, CA · <a href="mailto:urethina@gmail.com">urethina@gmail.com</a>
+          <a href="mailto:urethina@gmail.com">urethina@gmail.com</a>
         </div>
       </header>
-      <nav class="tabs" role="tablist" aria-label="Portfolio sections">
-        <button
-          class="tab"
-          id="resume-tab"
-          type="button"
-          role="tab"
-          aria-selected="true"
-          aria-controls="page-panel"
-          tabindex="0"
-          data-view="resume"
-        >
-          Resume
-        </button>
-        <button
-          class="tab"
-          id="research-tab"
-          type="button"
-          role="tab"
-          aria-selected="false"
-          aria-controls="page-panel"
-          tabindex="-1"
-          data-view="research"
-        >
-          Research &amp; Patents
-        </button>
+      <nav class="tabs" aria-label="Portfolio pages">
+        <a class="tab" href="index.html" aria-current="page">Resume</a>
+        <a class="tab" href="research.html">Research &amp; Patents</a>
+        <a class="tab" href="about.html">About</a>
       </nav>
-      <div id="page-panel" role="tabpanel" aria-labelledby="resume-tab" tabindex="0">
-      <section data-view="resume">
+      <section>
         <h2>
           Professional Profile
         </h2>
@@ -62,88 +40,7 @@
           scalability, and trustworthy intelligent systems.
         </p>
       </section>
-      <section data-view="research" hidden>
-        <h2>Research &amp; Patents</h2>
-        <p>Selected research and technical work across AI, distributed systems, and software architecture.</p>
-        <h3>Patents</h3>
-        <div class="patent-grid">
-          <article class="patent-card">
-            <p class="meta">Granted patent · March 2024 · Co-inventor</p>
-            <h4>Plug-and-Play React Component Architecture</h4>
-            <p class="patent-number">US 11,934,420 B2</p>
-            <p>
-              Reusable component architecture supporting modular development across enterprise
-              applications.
-            </p>
-            <a
-              class="card-link"
-              href="https://patents.google.com/patent/US11934420B2/en"
-              target="_blank"
-              rel="noopener noreferrer"
-            >View patent</a>
-          </article>
-          <article class="patent-card">
-            <p class="meta">Published patent application · February 2016</p>
-            <h4>Content Discovery and Ingestion</h4>
-            <p class="patent-number">US 2016/0042298 A1</p>
-            <p>
-              Methods for finding data files in content repositories and generating knowledge units
-              from key-term frequency and location.
-            </p>
-            <a
-              class="card-link"
-              href="https://patents.google.com/patent/US20160042298A1/en"
-              target="_blank"
-              rel="noopener noreferrer"
-            >View application</a>
-          </article>
-        </div>
-        <h3>Research &amp; Technical Work</h3>
-        <div class="research-grid">
-          <article class="research-card">
-            <p class="meta">Independent research · 2026</p>
-            <h4>Privacy-Preserving Synthetic Data Generation</h4>
-            <p>
-              Evaluated hybrid generative models across privacy, fidelity, and utility trade-offs,
-              documenting comparative results, including findings that did not support the initial
-              hypothesis.
-            </p>
-          </article>
-          <article class="research-card">
-            <p class="meta">Architecture research · 2026</p>
-            <h4>AI Productivity &amp; Engineering Observability</h4>
-            <p>
-              Proposed an architecture to correlate AI-assisted development activity with
-              engineering productivity and software delivery outcomes.
-            </p>
-          </article>
-          <article class="research-card">
-            <p class="meta">Collaborative research · 2025</p>
-            <h4>Multi-Agent Jira Prioritization</h4>
-            <p>
-              Co-authored a study of RAG-enabled multi-agent ticket classification and
-              prioritization. An initial proof of concept demonstrated 85% classification accuracy.
-            </p>
-          </article>
-          <article class="research-card">
-            <p class="meta">Applied engineering · 2025–2026</p>
-            <h4>Agentic AI &amp; Multi-Agent Orchestration</h4>
-            <p>
-              Advanced enterprise agentic AI architectures involving LLM orchestration, specialized
-              agents, and automated validation workflows.
-            </p>
-          </article>
-          <article class="research-card">
-            <p class="meta">Applied engineering · 2025–2026</p>
-            <h4>Distributed Systems Reliability</h4>
-            <p>
-              Led cross-platform automation and AI-assisted validation initiatives supporting
-              critical enterprise customer journeys.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section data-view="resume">
+      <section>
         <h2>
           Professional Experience
         </h2>
@@ -269,7 +166,7 @@
           </p>
         </div>
       </section>
-      <section data-view="resume">
+      <section>
         <h2>
           Technical Expertise
         </h2>
@@ -291,7 +188,7 @@
           Bamboo, Confluence.
         </p>
       </section>
-      <section data-view="resume">
+      <section>
         <h2>
           Presentations &amp; Recognition
         </h2>
@@ -304,7 +201,7 @@
           Award (2024); Inventor Award (2023).
         </p>
       </section>
-      <section data-view="resume">
+      <section>
         <h2>
           Education
         </h2>
@@ -317,50 +214,9 @@
           <strong>B.E., Computer Science</strong> · Anna University, Tamil Nadu, India (1992–1996).
         </p>
       </section>
-      </div>
+      <footer class="site-footer">
+        <p>&copy; 2026 Uma Rethina Smith. All rights reserved.</p>
+      </footer>
     </main>
-    <script>
-      const tabs = [...document.querySelectorAll('[role="tab"]')];
-      const viewSections = [...document.querySelectorAll("#page-panel > section[data-view]")];
-      const panel = document.getElementById("page-panel");
-
-      function selectTab(selectedTab, moveFocus = false) {
-        const selectedView = selectedTab.dataset.view;
-
-        for (const tab of tabs) {
-          const isSelected = tab === selectedTab;
-          tab.setAttribute("aria-selected", String(isSelected));
-          tab.tabIndex = isSelected ? 0 : -1;
-        }
-
-        for (const section of viewSections) {
-          section.hidden = section.dataset.view !== selectedView;
-        }
-
-        panel.setAttribute("aria-labelledby", selectedTab.id);
-        panel.classList.remove("fade-in");
-        void panel.offsetWidth;
-        panel.classList.add("fade-in");
-        if (moveFocus) selectedTab.focus();
-      }
-
-      for (const tab of tabs) {
-        tab.addEventListener("click", () => selectTab(tab));
-        tab.addEventListener("keydown", (event) => {
-          const currentIndex = tabs.indexOf(tab);
-          let nextIndex = currentIndex;
-
-          if (event.key === "ArrowRight") nextIndex = (currentIndex + 1) % tabs.length;
-          if (event.key === "ArrowLeft") nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
-          if (event.key === "Home") nextIndex = 0;
-          if (event.key === "End") nextIndex = tabs.length - 1;
-
-          if (nextIndex !== currentIndex) {
-            event.preventDefault();
-            selectTab(tabs[nextIndex], true);
-          }
-        });
-      }
-    </script>
   </body>
 </html>
