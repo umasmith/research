@@ -230,14 +230,16 @@ a:hover {
 }
 
 .patent-grid,
-.research-grid {
+.research-grid,
+.reading-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
 .patent-card,
-.research-card {
+.research-card,
+.reading-card {
   min-width: 0;
   padding: 20px;
   border: 1px solid var(--line);
@@ -262,6 +264,10 @@ a:hover {
   grid-column: 1 / -1;
 }
 
+.reading-card {
+  grid-column: 1 / -1;
+}
+
 .paper-abstract {
   max-width: 82ch;
 }
@@ -281,6 +287,16 @@ a:hover {
 .research-card p:last-child,
 .patent-card p:last-child {
   margin-bottom: 0;
+}
+
+.reference-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.reading-card > .reference-columns h4 {
+  margin-top: 0;
 }
 
 @media (max-width: 650px) {
@@ -309,7 +325,12 @@ a:hover {
   }
 
   .patent-grid,
-  .research-grid {
+  .research-grid,
+  .reading-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reference-columns {
     grid-template-columns: 1fr;
   }
 }
